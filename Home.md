@@ -1,5 +1,6 @@
 This is my list of things I would like to add (not ranked).
 
+* Generate hosts file from launch-c2 script
 * Fix top level CNAME to dynamically point to LB
 * Fix NGINX config t dynamically point to app servers
 * Fix demo app config to dynamically point to RDS
